@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://glp1brainfog.org/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -73,6 +73,11 @@
   <url>
     <loc>https://glp1brainfog.org/blog/mounjaro-fatigue/</loc>
     <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://glp1brainfog.org/blog/protein-on-a-glp-1/</loc>
+    <lastmod>2026-11-03</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
